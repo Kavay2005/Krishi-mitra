@@ -1,0 +1,25 @@
+{
+  "id": "39c060c7",
+  "title": "Weather in Lucknow — is it safe to spray on suga…",
+  "created_at": "2026-04-22T11:23:07.877018",
+  "updated_at": "2026-04-22T11:26:14.124744",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Weather in Lucknow — is it safe to spray on sugarcane?",
+      "timestamp": "2026-04-22T11:26:12.643448"
+    },
+    {
+      "role": "assistant",
+      "content": "⚠️ Weather unavailable: `HTTP 401: city not found or key invalid`",
+      "timestamp": "2026-04-22T11:26:14.124744",
+      "meta": {
+        "route": "weather+rag",
+        "city": "Lucknow",
+        "commodity": "Sugarcane",
+        "state": "Haryana",
+        "chunks_used": 0
+      }
+    }
+  ]
+}
